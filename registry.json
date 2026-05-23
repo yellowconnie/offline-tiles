@@ -1,5 +1,18 @@
 {
   "version": 1,
   "updated": "2026-05-22",
-  "regions": []
+  "regions": [
+    {
+      "id": "dpz8",
+      "displayName": "Toronto",
+      "geohash": "dpz8",
+      "fileName": "dpz8.mbtiles",
+      "downloadURL": "https://github.com/yellowconnie/offline-tiles/releases/download/toronto-dpz8-v1/dpz8.mbtiles",
+      "sha256": "ff5914675139ad21abfc1805bd241366a9eba81972e5752b7af3a0981f40e4d4",
+      "fileSizeMB": 36,
+      "format": "pbf",
+      "minZoom": 0,
+      "maxZoom": 14
+    }
+  ]
 }
