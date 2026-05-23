@@ -1,0 +1,5 @@
+*.mbtiles
+*.osm.pbf
+coastline/
+landcover/
+tmp/
